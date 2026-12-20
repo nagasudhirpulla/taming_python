@@ -12,7 +12,7 @@ Run the official PowerShell install script or download the installer from [Ollam
 irm https://ollama.com/install.ps1 | iex
 ```
 
-![image.png](image.png)
+![image.png](https://raw.githubusercontent.com/nagasudhirpulla/taming_python/937b667272347cd646e31149667744747cdef0e9/blog/skills/assets/img/ollama%20installed.png)
 
 ### Linux
 
@@ -132,7 +132,7 @@ On Windows and Linux systems with Intel Arc discrete or integrated GPUs, enable 
     
     *(Restart Ollama completely after setting.)*
     
-    ![image.png](image%201.png)
+    ![image.png](https://raw.githubusercontent.com/nagasudhirpulla/taming_python/937b667272347cd646e31149667744747cdef0e9/blog/skills/assets/img/ollama%20intel%20gpu%20env%20vars.png)
     
 - **Linux (`systemd`):** Add both `Environment=` lines via `sudo systemctl edit ollama` and restart the service.
 - **Verify GPU usage:** Run a model and check that the `PROCESSOR` column shows `100% GPU`:
@@ -146,7 +146,7 @@ On Windows and Linux systems with Intel Arc discrete or integrated GPUs, enable 
 
 # Setup OpenCode
 
-![image.png](image%202.png)
+![image.png](https://raw.githubusercontent.com/nagasudhirpulla/taming_python/937b667272347cd646e31149667744747cdef0e9/blog/skills/assets/img/opencode%20in%20cmd.png)
 
 ## Install OpenCode
 
@@ -240,5 +240,5 @@ Leave **2–4 GB** of VRAM/RAM free for your OS, IDE, and the KV cache (`OLLAMA_
 > **Tip:** Mixture-of-Experts (MoE) models like `qwen3-coder:30b` activate only a fraction of their parameters per token (~3.3B active), giving you near-30B intelligence at much faster token speeds—provided the full model fits in memory.
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTEwODQzMTEyOTBdfQ==
+eyJoaXN0b3J5IjpbLTk5MzUzMzQyNywtMTA4NDMxMTI5MF19
 -->
