@@ -221,7 +221,7 @@ Run `opencode` in your project directory—it will load **Qwen 3 (8B)** automati
 
 # Using OpenCode inside VS Code
 
-![image.png](image%203.png)
+![image.png](https://raw.githubusercontent.com/nagasudhirpulla/taming_python/937b667272347cd646e31149667744747cdef0e9/blog/skills/assets/img/opencode%20in%20vs%20code.png)
 
 - Open a new terminal and type `opencode` . This will open opencode agent in the project folder
 - OpenCode extension can also be used (optional) for convinience
@@ -240,5 +240,6 @@ Leave **2–4 GB** of VRAM/RAM free for your OS, IDE, and the KV cache (`OLLAMA_
 > **Tip:** Mixture-of-Experts (MoE) models like `qwen3-coder:30b` activate only a fraction of their parameters per token (~3.3B active), giving you near-30B intelligence at much faster token speeds—provided the full model fits in memory.
 
 <!--stackedit_data:
-eyJoaXN0b3J5IjpbLTk5MzUzMzQyNywtMTA4NDMxMTI5MF19
+eyJoaXN0b3J5IjpbLTExNjExMTkyOTQsLTEwODQzMTEyOTBdfQ
+==
 -->
